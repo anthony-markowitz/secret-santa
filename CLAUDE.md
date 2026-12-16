@@ -40,7 +40,8 @@ Web browser:
 Business model: free; earns affiliate commissions on Gift Finder/Amazon links.
 
 ## Page content decisions
-- Steps: 1 Join (Option A app / Option B browser), 2 Draw a name (+ screenshot tip),
+- Steps: 1 Join (app "Recommended"; browser is a fallback with a "Heads up" warning:
+  email + code, harder free-text ideas, must come back via this page), 2 Draw a name (+ screenshot tip),
   3 Add 3 gift ideas + Hobbies and interests.
 - "What to write": 3 gift ideas (things you'd like; a small luxury is great) and the
   Hobbies box (what you're into, treats, sizes/colors, things to skip).

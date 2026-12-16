@@ -11,7 +11,7 @@ DrawNames group invite: https://www.drawnames.com/t/qJ4lX6k
 DrawNames iOS app: https://apps.apple.com/us/app/drawnames-secret-santa-app/id932002377
 
 ## Key facts (keep the page consistent with these)
-- Event: Thursday, Dec 24, 2026, Christmas Eve at cousin JJ's. $50 limit. 20 participants.
+- Event: Thursday, Dec 24, 2026, Christmas Eve at cousin JJ and Patrick's (Big Patrick; they're hosting). $50 limit. 20 participants.
 - Deadline: draw a name + wish list done by **Saturday, Dec 19, 10am**.
 - Gifts: wrapped, tag says "To: [name]" with no "From".
 - Household exclusions are already configured in DrawNames; don't mention them on the page.

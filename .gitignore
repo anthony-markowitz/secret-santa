@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs / env
+*.log
+.env
+.env.*
+
+# Screen recordings and screenshots used while testing DrawNames
+*.mp4
+*.mov
+*.MOV
+screenshots/
+
+# Private notes (family roster, message drafts). This repo is PUBLIC.
+private/
+
+# Tooling
+node_modules/
